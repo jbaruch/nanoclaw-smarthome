@@ -1,0 +1,5 @@
+# Opts this repository into the scheduled backstop in jbaruch/coding-policy.
+# The backstop reviews eligible same-repository PRs. It skips fork PRs.
+# The scheduled backstop uses credentials in coding-policy.
+# Removing this marker disables the backstop only. Event-triggered reviews
+# still use .github/workflows/review-trigger.yml and FLEET_DISPATCH_TOKEN.
